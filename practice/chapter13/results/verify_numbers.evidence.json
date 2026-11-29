@@ -1,14 +1,14 @@
 {
   "file": "verify_numbers.py",
   "chapter_relpath": "practice/chapter13/code/verify_numbers.py",
-  "started_at": "2026-11-15T18:54:38.111657+09:00",
-  "duration_sec": 0.03,
+  "started_at": "2026-11-23T18:16:15.095500+09:00",
+  "duration_sec": 0.02,
   "exit_code": 0,
   "timed_out": false,
   "success": true,
   "python_version": "3.14.6",
   "platform": "macOS-14.3.1-arm64-arm-64bit-Mach-O",
-  "source_sha256": "52e58ac546eaf9facb61c993ac649d91668977718c00db4eab8c14b00e2de977",
-  "output_sha256": "2d52766e59929287717f87a7967c3922afc483e515187e415dd163d417ffaca9",
+  "source_sha256": "32bd09bd94e9b82d159616df23a652f1158a88f4c63afe471a5ac02275a7ab2f",
+  "output_sha256": "9883b620495b00db23ea920f01185caea33d7e6bf53373bad624b2c402927efc",
   "output_log": "practice/chapter13/results/verify_numbers.log"
 }
